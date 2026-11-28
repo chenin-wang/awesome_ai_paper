@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.11.21
+## Updated on 2026.11.28
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## 多模态
